@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Instant Eats - Burger Végé Gourmand + Quiz</title>
+<style>
+  body { margin: 0; font-family: 'Arial Rounded MT Bold','Helvetica Neue',sans-serif; background: #FFEEE9; color: #2D1C1C; padding: 10vh 8vw; line-height: 1.8; }
+  .title { font-size: 3.2em; color: #34C88A; font-weight: bold; text-shadow: 0 0 12px #b4f5dd; margin-bottom: 5vh; }
+  .platforms { font-size: 1.2em; color: #34C88A; margin-bottom: 10vh; }
+  .platforms a { color: #34C88A; text-decoration: none; margin: 0 0.5em; }
+  .card { background: #FFF3F1; border-radius: 40px; padding: 8vh 6vw; box-shadow: 0 10px 40px rgba(0,0,0,0.1); margin-bottom: 8vh; }
+  .section, .step { margin-bottom: 6vh; font-size: 1.25em; }
+  .highlight { background: #FFE0D6; border-left: 8px solid #34C88A; padding: 3vh 4vw; border-radius: 30px; margin-bottom: 6vh; font-size: 1.1em; }
+  b { color: #4B2F2F; }
+  ul.ingredients { margin: 2vh 0 6vh 2vw; font-size: 1.2em; color: #3B2C2C; }
+  ul.ingredients li { margin-bottom: 0.8em; }
+  .quiz { display: flex; flex-wrap: wrap; justify-content: space-around; font-size: 1.5em; }
+  .quiz button { width: 200px; height: 80px; margin: 10px; border-radius: 20px; border: 2px solid #34C88A; background: #FFF3F1; color: #2D1C1C; font-weight: bold; font-size: 1.2em; cursor: pointer; transition: 0.3s; }
+  .quiz button:hover { background: #34C88A; color: white; }
+  @media (max-width:768px) { .title { font-size: 2.4em; margin-bottom: 5vh; } .card { padding: 6vh 4vw; } .section, .step, .highlight { font-size: 1.2em; margin-bottom: 5vh; } ul.ingredients { font-size: 1.1em; } .quiz button { width: 45%; height: 60px; font-size: 1em; } }
+</style>
+</head>
+<body>
+  <div class="title">🍔 Burger Végé Gourmand</div>
+  <div class="platforms">
+    Disponible sur 
+    <a href="https://www.tiktok.com/@instant.eats7" target="_blank">TikTok</a> • 
+    <a href="https://www.instagram.com/instant_eats_" target="_blank">Instagram</a> • 
+    <a href="https://www.facebook.com/instant.eats" target="_blank">Facebook</a>
+  </div>
+  <div class="card">
+    <div class="section"><b>Temps :</b> 25 min | <b>Style :</b> Végé | <b>Difficulté :</b> Facile | <b>Budget :</b> 💸</div>
+    <div class="section"><b>Ingrédients :</b>
+      <ul class="ingredients">
+        <li>2 pains burger briochés</li>
+        <li>150g de galettes de pois chiches ou lentilles</li>
+        <li>1 avocat mûr</li>
+        <li>50g de fromage râpé (optionnel)</li>
+        <li>2 c. à soupe de mayonnaise ou sauce yaourt</li>
+        <li>Feuilles de salade, rondelles de tomates</li>
+        <li>1 c. à café d'huile d'olive</li>
+        <li>Sel, poivre, paprika</li>
+      </ul>
+    </div>
+    <div class="step"><b>1.</b> Prépare les galettes végétariennes en écrasant les pois chiches cuits et mélange-les avec sel, poivre et paprika. Forme 2 galettes épaisses.
+      <div class="highlight">💡 Astuce : Laisse reposer 5 min au frais pour que les galettes se tiennent mieux à la cuisson.</div>
+    </div>
+    <div class="step"><b>2.</b> Chauffe l'huile d'olive à feu moyen et fais cuire les galettes 3-4 min de chaque côté jusqu'à ce qu'elles soient dorées.
+      <div class="highlight">🔥 Conseil : Ne les retourne qu'une seule fois pour éviter qu'elles se cassent.</div>
+    </div>
+    <div class="step"><b>3.</b> Prépare la sauce : écrase l'avocat et mélange avec mayonnaise, sel et poivre pour obtenir une sauce onctueuse.
+      <div class="highlight">💪 Motivation : Cette sauce apporte crémeux et fraîcheur, parfaite pour un burger végétarien gourmand.</div>
+    </div>
+    <div class="step"><b>4.</b> Toaste légèrement les pains. Étale la sauce, ajoute salade, tomates et la galette. Si tu veux, ajoute un peu de fromage râpé. Referme et presse légèrement.
+      <div class="highlight">🎯 Présentation : Coupe en deux pour voir les couleurs et le moelleux de l'avocat.</div>
+    </div>
+    <p style="font-size:0.8em;color:#888;">Participe au challenge #InstantEatsChallenge – Merci pour le soutien 🙏</p>
+  </div>
+
+  <div class="card">
+    <div class="title">🎉 Quiz Végé Express</div>
+    <p>Quelle est la base principale de ce burger ?</p>
+    <div class="quiz">
+      <button onclick="alert('❌ Faux ! Ce n’est pas le pain.')">Pain</button>
+      <button onclick="alert('✔️ Correct ! Les galettes de pois chiches ou lentilles.')">Galettes de pois chiches/lentilles</button>
+      <button onclick="alert('❌ Faux ! Ce n’est pas l’avocat.')">Avocat</button>
+      <button onclick="alert('❌ Faux ! Ce n’est pas la salade.')">Salade</button>
+    </div>
+  </div>
+</body>
+</html>
+
